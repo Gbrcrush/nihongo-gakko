@@ -4,213 +4,276 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Nihongo Gakkō - Belajar Bahasa Jepang</title>
+
 <style>
-body { font-family: Arial, sans-serif; background-color: #fff8f0; color: #333; margin:0; padding:0;}
-header { background-color: #f4a261; color:white; padding:20px; text-align:center;}
-nav ul { display:flex; justify-content:center; list-style:none; background-color:#264653; padding:10px 0; margin:0; flex-wrap:wrap;}
+body { font-family: Arial; background:#fff8f0; margin:0;}
+header { background:#f4a261; color:white; padding:20px; text-align:center;}
+nav ul { display:flex; justify-content:center; list-style:none; background:#264653; padding:10px; margin:0; flex-wrap:wrap;}
 nav ul li { margin:5px 15px;}
 nav ul li a { color:white; text-decoration:none; font-weight:bold;}
 main { padding:20px;}
-.table-container { overflow-x:auto; margin-bottom:30px;}
-table { border-collapse: collapse; width:100%; max-width:1000px;}
-table, th, td { border:1px solid #333;}
-th, td { padding:10px; text-align:center;}
-button { padding:5px 10px; cursor:pointer; border:none; background-color:#2a9d8f; color:white; border-radius:4px; margin:2px;}
-button:hover { background-color:#21867a;}
-footer { text-align:center; padding:15px; background-color:#264653; color:white; margin-top:20px;}
-#feedback { margin-top:10px; font-weight:bold;}
-input[type="text"] { padding:5px 10px; margin-bottom:15px; width:100%; max-width:300px; border:1px solid #333; border-radius:4px;}
-#choices button { display:block; margin:5px 0; }
-section { margin-bottom:40px; }
+table { border-collapse: collapse; width:100%;}
+th,td { border:1px solid #333; padding:8px; text-align:center;}
+button { background:#2a9d8f; color:white; border:none; padding:6px; cursor:pointer;}
+#choices button{display:block;margin:5px 0;}
+section{margin-bottom:40px;}
+
+#popup{
+position:fixed;
+top:40%;
+left:50%;
+transform:translate(-50%,-50%);
+background:white;
+padding:20px;
+border:2px solid black;
+display:none;
+font-size:20px;
+}
 </style>
 </head>
+
 <body>
+
 <header>
 <h1>Nihongo Gakkō</h1>
-<p>Belajar Bahasa Jepang dengan mudah dan interaktif!</p>
+<p>Belajar Bahasa Jepang Interaktif 🔥</p>
 </header>
 
 <nav>
 <ul>
 <li><a href="#hiragana">Hiragana</a></li>
 <li><a href="#katakana">Katakana</a></li>
-<li><a href="#kosakataN5">Kosakata N5</a></li>
-<li><a href="#kosakataN4">Kosakata N4</a></li>
-<li><a href="#kosakataN1">Kosakata N1</a></li>
+<li><a href="#kosakataN5">N5</a></li>
+<li><a href="#kosakataN4">N4</a></li>
+<li><a href="#kosakataN1">N1</a></li>
+<li><a href="#kanji">Kanji</a></li>
 <li><a href="#latihan">Latihan</a></li>
 </ul>
 </nav>
 
 <main>
-<!-- Hiragana -->
+
+<!-- HIRAGANA -->
 <section id="hiragana">
-<h2>Hiragana Lengkap</h2>
-<div class="table-container">
+<h2>Hiragana</h2>
 <table>
-<tr><th>Huruf</th><th>Romaji</th><th>Audio</th></tr>
-<tr><td>あ</td><td>a</td><td><button onclick="playAudio('あ')">▶️</button></td></tr>
-<tr><td>い</td><td>i</td><td><button onclick="playAudio('い')">▶️</button></td></tr>
-<tr><td>う</td><td>u</td><td><button onclick="playAudio('う')">▶️</button></td></tr>
-<tr><td>え</td><td>e</td><td><button onclick="playAudio('え')">▶️</button></td></tr>
-<tr><td>お</td><td>o</td><td><button onclick="playAudio('お')">▶️</button></td></tr>
-<!-- Lanjutkan semua huruf Hiragana sampai ん -->
+<tr><th>Huruf</th><th>Romaji</th></tr>
+<tr><td>あ</td><td>a</td></tr>
+<tr><td>い</td><td>i</td></tr>
+<tr><td>う</td><td>u</td></tr>
+<tr><td>え</td><td>e</td></tr>
+<tr><td>お</td><td>o</td></tr>
 </table>
-</div>
 </section>
 
-<!-- Katakana -->
+<!-- KATAKANA -->
 <section id="katakana">
-<h2>Katakana Lengkap</h2>
-<div class="table-container">
+<h2>Katakana</h2>
 <table>
-<tr><th>Huruf</th><th>Romaji</th><th>Audio</th></tr>
-<tr><td>ア</td><td>a</td><td><button onclick="playAudio('ア')">▶️</button></td></tr>
-<tr><td>イ</td><td>i</td><td><button onclick="playAudio('イ')">▶️</button></td></tr>
-<tr><td>ウ</td><td>u</td><td><button onclick="playAudio('ウ')">▶️</button></td></tr>
-<tr><td>エ</td><td>e</td><td><button onclick="playAudio('エ')">▶️</button></td></tr>
-<tr><td>オ</td><td>o</td><td><button onclick="playAudio('オ')">▶️</button></td></tr>
-<!-- Lanjutkan semua huruf Katakana sampai ン -->
+<tr><th>Huruf</th><th>Romaji</th></tr>
+<tr><td>ア</td><td>a</td></tr>
+<tr><td>イ</td><td>i</td></tr>
+<tr><td>ウ</td><td>u</td></tr>
+<tr><td>エ</td><td>e</td></tr>
+<tr><td>オ</td><td>o</td></tr>
 </table>
-</div>
 </section>
 
-<!-- Kosakata N5 -->
-<section id="kosakataN5">
-<h2>Kosakata N5</h2>
-<input type="text" id="searchN5" placeholder="Cari kata N5..." onkeyup="filterTable('vocabTableN5','searchN5')">
-<div class="table-container">
-<table id="vocabTableN5">
-<tr><th>Kata Jepang</th><th>Romaji</th><th>Arti</th><th>Audio</th></tr>
+<!-- VOCAB -->
+<section id="kosakataN5"><h2>Kosakata N5</h2><table id="vocabTableN5"></table></section>
+<section id="kosakataN4"><h2>Kosakata N4</h2><table id="vocabTableN4"></table></section>
+<section id="kosakataN1"><h2>Kosakata N1</h2><table id="vocabTableN1"></table></section>
+
+<!-- KANJI -->
+<section id="kanji">
+<h2>Kanji</h2>
+<table id="kanjiTable">
+<tr><th>Kanji</th><th>Arti</th><th>On</th><th>Kun</th></tr>
 </table>
-</div>
 </section>
 
-<!-- Kosakata N4 -->
-<section id="kosakataN4">
-<h2>Kosakata N4</h2>
-<input type="text" id="searchN4" placeholder="Cari kata N4..." onkeyup="filterTable('vocabTableN4','searchN4')">
-<div class="table-container">
-<table id="vocabTableN4">
-<tr><th>Kata Jepang</th><th>Romaji</th><th>Arti</th><th>Audio</th></tr>
-</table>
-</div>
-</section>
-
-<!-- Kosakata N1 -->
-<section id="kosakataN1">
-<h2>Kosakata N1</h2>
-<input type="text" id="searchN1" placeholder="Cari kata N1..." onkeyup="filterTable('vocabTableN1','searchN1')">
-<div class="table-container">
-<table id="vocabTableN1">
-<tr><th>Kata Jepang</th><th>Romaji</th><th>Arti</th><th>Audio</th></tr>
-</table>
-</div>
-</section>
-
-<!-- Latihan -->
+<!-- LATIHAN -->
 <section id="latihan">
-<h2>Latihan Pilihan Ganda</h2>
+<h2>Latihan Mode Game</h2>
+
+<select id="levelSelect">
+<option value="N5">N5</option>
+<option value="N4">N4</option>
+<option value="N1">N1</option>
+</select>
+
+<p>⏱ <span id="timer">10</span></p>
+<p>🏆 <span id="score">0</span></p>
+<p>❤️ <span id="lives">❤️❤️❤️</span></p>
+
 <p id="question"></p>
 <div id="choices"></div>
-<p id="feedback"></p>
-<button onclick="nextQuestion()">Soal Berikutnya</button>
+
+<button onclick="prepareQuestions()">Mulai Ulang</button>
 </section>
 
 </main>
 
-<footer>
-<p>© 2026 Nihongo Gakkō | Belajar Bahasa Jepang</p>
-</footer>
+<div id="popup"></div>
 
 <script>
-// Dummy Audio
-function playAudio(huruf){ alert("Audio untuk: "+huruf+" (dummy)"); }
 
-// Load kosakata
+// ================= LOAD VOCAB =================
 const vocabFiles={
   N5:["n5_vocab_part1.json","n5_vocab_part2.json","n5_vocab_part3.json","n5_vocab_part4.json"],
   N4:["n4_vocab_part1.json","n4_vocab_part2.json","n4_vocab_part3.json","n4_vocab_part4.json","n4_vocab_part5.json","n4_vocab_part6.json","n4_vocab_part7.json","n4_vocab_part8.json"],
-  N1:["n1_vocab_part1.json","n1_vocab_part2.json","n1_vocab_part3.json","n1_vocab_part4.json","n1_vocab_part5.json"]
+  N1:["n1_vocab_part1.json","n1_vocab_part2.json","n1_vocab_part3.json","n1_vocab_part4.json","n1_vocab_part5.json","n1_vocab_part6.json","n1_vocab_part7.json","n1_vocab_part8.json","n1_vocab_part9.json","n1_vocab_part10.json"]
 };
+
 let allVocab={N5:[],N4:[],N1:[]};
 
-function loadVocab(level){
-  vocabFiles[level].forEach(file=>{
-    fetch(file).then(res=>res.json()).then(data=>{
-      allVocab[level].push(...data);
-      const table=document.getElementById("vocabTable"+level);
-      data.forEach(item=>{
-        const row=table.insertRow();
-        row.innerHTML=`<td>${item.japanese}</td><td>${item.romaji}</td><td>${item.meaning}</td>
-        <td><button onclick="playAudio('${item.japanese}')">▶️</button></td>`;
-      });
-    });
-  });
+async function loadVocab(level){
+for(let file of vocabFiles[level]){
+const res=await fetch(file);
+const data=await res.json();
+allVocab[level].push(...data);
+
+const table=document.getElementById("vocabTable"+level);
+data.forEach(v=>{
+let row=table.insertRow();
+row.innerHTML=`<td>${v.japanese}</td><td>${v.romaji}</td><td>${v.meaning}</td>`;
+});
+}
 }
 
-// Filter search
-function filterTable(tableId,inputId){
-  const input=document.getElementById(inputId).value.toLowerCase();
-  const table=document.getElementById(tableId);
-  const tr=table.getElementsByTagName("tr");
-  for(let i=1;i<tr.length;i++){
-    const td=tr[i].getElementsByTagName("td")[0];
-    tr[i].style.display=td && td.textContent.toLowerCase().includes(input)?"":"none";
-  }
+// ================= LOAD KANJI =================
+async function loadKanji(){
+const res=await fetch("kanji.json");
+const data=await res.json();
+
+const table=document.getElementById("kanjiTable");
+
+data.forEach(k=>{
+let row=table.insertRow();
+row.innerHTML=`
+<td>${k.kanji}</td>
+<td>${k.arti}</td>
+<td>${k.on}</td>
+<td>${k.kun}</td>
+`;
+});
 }
 
-// Latihan N1
-let questions = [], currentQ = 0;
+// ================= GAME =================
+let questions=[],currentQ=0,score=0,lives=3,timer=10,interval;
+
+function getChoices(correct,data){
+let set=new Set([correct]);
+while(set.size<4){
+set.add(data[Math.floor(Math.random()*data.length)].romaji);
+}
+return [...set].sort(()=>Math.random()-0.5);
+}
 
 function prepareQuestions(){
-  const gabungan = [...allVocab.N5, ...allVocab.N4];
+const level=document.getElementById("levelSelect").value;
+const data=allVocab[level];
 
-  questions = gabungan.map(item => ({
-    q: item.japanese,
-    correct: item.romaji,
-    choices: shuffle([
-      item.romaji,
-      getRandomChoice(item.romaji, gabungan),
-      getRandomChoice(item.romaji, gabungan)
-    ])
-  }));
+if(data.length===0){alert("Data belum load");return;}
 
-  nextQuestion();
+score=0;lives=3;currentQ=0;
+
+questions=data.map(x=>({
+q:x.japanese,
+correct:x.romaji,
+choices:getChoices(x.romaji,data)
+}));
+
+updateUI();
+nextQuestion();
 }
-function getRandomChoice(exclude, array){
-  let choice;
-  do {
-    choice = array[Math.floor(Math.random() * array.length)].romaji;
-  } while (choice === exclude);
-  return choice;
+
+function startTimer(){
+clearInterval(interval);
+timer=10;
+document.getElementById("timer").innerText=timer;
+
+interval=setInterval(()=>{
+timer--;
+document.getElementById("timer").innerText=timer;
+
+if(timer<=0){
+clearInterval(interval);
+lives--;
+showPopup("⏰ Waktu Habis!");
+updateUI();
+currentQ++;
+setTimeout(nextQuestion,1000);
 }
-function shuffle(arr){ for(let i=arr.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [arr[i],arr[j]]=[arr[j],arr[i]];} return arr; }
+},1000);
+}
+
 function nextQuestion(){
-  if(questions.length===0) return;
-  const q=questions[currentQ];
-  document.getElementById("question").innerText=`Apa romaji dari kata: ${q.q}?`;
-  const choicesDiv=document.getElementById("choices");
-  choicesDiv.innerHTML="";
-  shuffle(q.choices).forEach(c=>{
-    const btn=document.createElement("button");
-    btn.innerText=c;
-    btn.onclick=()=>checkAnswer(c,q.correct);
-    choicesDiv.appendChild(btn);
-  });
-}
-function checkAnswer(selected,correct){
-  const fb=document.getElementById("feedback");
-  fb.innerText=selected===correct?"✅ Benar!":`❌ Salah! Jawaban benar: ${correct}`;
-  currentQ=(currentQ+1)%questions.length;
+if(lives<=0){
+document.getElementById("question").innerText="💀 GAME OVER";
+document.getElementById("choices").innerHTML="";
+return;
 }
 
-// Load semua kosakata
-document.addEventListener("DOMContentLoaded",()=>{
-  loadVocab("N5");
-  loadVocab("N4");
-  loadVocab("N1");
-  setTimeout(prepareQuestions,1000); // tunggu N1 load
+if(currentQ>=questions.length) currentQ=0;
+
+let q=questions[currentQ];
+
+document.getElementById("question").innerText="Apa romaji dari: "+q.q;
+
+let div=document.getElementById("choices");
+div.innerHTML="";
+
+q.choices.forEach(c=>{
+let b=document.createElement("button");
+b.innerText=c;
+b.onclick=()=>checkAnswer(c,q.correct);
+div.appendChild(b);
 });
+
+startTimer();
+}
+
+function checkAnswer(ans,correct){
+clearInterval(interval);
+
+if(ans===correct){
+score++;
+showPopup("✅ Benar!");
+}else{
+lives--;
+showPopup("❌ Salah!");
+}
+
+updateUI();
+currentQ++;
+setTimeout(nextQuestion,1000);
+}
+
+function updateUI(){
+document.getElementById("score").innerText=score;
+document.getElementById("lives").innerText="❤️".repeat(lives);
+}
+
+// ================= POPUP =================
+function showPopup(text){
+let p=document.getElementById("popup");
+p.innerText=text;
+p.style.display="block";
+setTimeout(()=>p.style.display="none",800);
+}
+
+// ================= INIT =================
+document.addEventListener("DOMContentLoaded",async()=>{
+await loadVocab("N5");
+await loadVocab("N4");
+await loadVocab("N1");
+await loadKanji();
+prepareQuestions();
+document.getElementById("levelSelect").addEventListener("change",prepareQuestions);
+});
+
 </script>
+
 </body>
 </html>
