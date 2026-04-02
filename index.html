@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nihongo Gakkō - Belajar Bahasa Jepang</title>
+<style>
+body { font-family: Arial, sans-serif; background-color: #fff8f0; color: #333; margin:0; padding:0;}
+header { background-color: #f4a261; color:white; padding:20px; text-align:center;}
+nav ul { display:flex; justify-content:center; list-style:none; background-color:#264653; padding:10px 0; margin:0; flex-wrap:wrap;}
+nav ul li { margin:5px 15px;}
+nav ul li a { color:white; text-decoration:none; font-weight:bold;}
+main { padding:20px;}
+.table-container { overflow-x:auto; margin-bottom:30px;}
+table { border-collapse: collapse; width:100%; max-width:1000px;}
+table, th, td { border:1px solid #333;}
+th, td { padding:10px; text-align:center;}
+button { padding:5px 10px; cursor:pointer; border:none; background-color:#2a9d8f; color:white; border-radius:4px; margin:2px;}
+button:hover { background-color:#21867a;}
+footer { text-align:center; padding:15px; background-color:#264653; color:white; margin-top:20px;}
+#feedback { margin-top:10px; font-weight:bold;}
+input[type="text"] { padding:5px 10px; margin-bottom:15px; width:100%; max-width:300px; border:1px solid #333; border-radius:4px;}
+#choices button { display:block; margin:5px 0; }
+section { margin-bottom:40px; }
+</style>
+</head>
+<body>
+<header>
+<h1>Nihongo Gakkō</h1>
+<p>Belajar Bahasa Jepang dengan mudah dan interaktif!</p>
+</header>
+
+<nav>
+<ul>
+<li><a href="#hiragana">Hiragana</a></li>
+<li><a href="#katakana">Katakana</a></li>
+<li><a href="#kosakataN5">Kosakata N5</a></li>
+<li><a href="#kosakataN4">Kosakata N4</a></li>
+<li><a href="#kosakataN1">Kosakata N1</a></li>
+<li><a href="#latihan">Latihan</a></li>
+</ul>
+</nav>
+
+<main>
+<!-- Hiragana -->
+<section id="hiragana">
+<h2>Hiragana Lengkap</h2>
+<div class="table-container">
+<table>
+<tr><th>Huruf</th><th>Romaji</th><th>Audio</th></tr>
+<tr><td>あ</td><td>a</td><td><button onclick="playAudio('あ')">▶️</button></td></tr>
+<tr><td>い</td><td>i</td><td><button onclick="playAudio('い')">▶️</button></td></tr>
+<tr><td>う</td><td>u</td><td><button onclick="playAudio('う')">▶️</button></td></tr>
+<tr><td>え</td><td>e</td><td><button onclick="playAudio('え')">▶️</button></td></tr>
+<tr><td>お</td><td>o</td><td><button onclick="playAudio('お')">▶️</button></td></tr>
+<!-- Lanjutkan semua huruf Hiragana sampai ん -->
+</table>
+</div>
+</section>
+
+<!-- Katakana -->
+<section id="katakana">
+<h2>Katakana Lengkap</h2>
+<div class="table-container">
+<table>
+<tr><th>Huruf</th><th>Romaji</th><th>Audio</th></tr>
+<tr><td>ア</td><td>a</td><td><button onclick="playAudio('ア')">▶️</button></td></tr>
+<tr><td>イ</td><td>i</td><td><button onclick="playAudio('イ')">▶️</button></td></tr>
+<tr><td>ウ</td><td>u</td><td><button onclick="playAudio('ウ')">▶️</button></td></tr>
+<tr><td>エ</td><td>e</td><td><button onclick="playAudio('エ')">▶️</button></td></tr>
+<tr><td>オ</td><td>o</td><td><button onclick="playAudio('オ')">▶️</button></td></tr>
+<!-- Lanjutkan semua huruf Katakana sampai ン -->
+</table>
+</div>
+</section>
+
+<!-- Kosakata N5 -->
+<section id="kosakataN5">
+<h2>Kosakata N5</h2>
+<input type="text" id="searchN5" placeholder="Cari kata N5..." onkeyup="filterTable('vocabTableN5','searchN5')">
+<div class="table-container">
+<table id="vocabTableN5">
+<tr><th>Kata Jepang</th><th>Romaji</th><th>Arti</th><th>Audio</th></tr>
+</table>
+</div>
+</section>
+
+<!-- Kosakata N4 -->
+<section id="kosakataN4">
+<h2>Kosakata N4</h2>
+<input type="text" id="searchN4" placeholder="Cari kata N4..." onkeyup="filterTable('vocabTableN4','searchN4')">
+<div class="table-container">
+<table id="vocabTableN4">
+<tr><th>Kata Jepang</th><th>Romaji</th><th>Arti</th><th>Audio</th></tr>
+</table>
+</div>
+</section>
+
+<!-- Kosakata N1 -->
+<section id="kosakataN1">
+<h2>Kosakata N1</h2>
+<input type="text" id="searchN1" placeholder="Cari kata N1..." onkeyup="filterTable('vocabTableN1','searchN1')">
+<div class="table-container">
+<table id="vocabTableN1">
+<tr><th>Kata Jepang</th><th>Romaji</th><th>Arti</th><th>Audio</th></tr>
+</table>
+</div>
+</section>
+
+<!-- Latihan -->
+<section id="latihan">
+<h2>Latihan Pilihan Ganda</h2>
+<p id="question"></p>
+<div id="choices"></div>
+<p id="feedback"></p>
+<button onclick="nextQuestion()">Soal Berikutnya</button>
+</section>
+
+</main>
+
+<footer>
+<p>© 2026 Nihongo Gakkō | Belajar Bahasa Jepang</p>
+</footer>
+
+<script>
+// Dummy Audio
+function playAudio(huruf){ alert("Audio untuk: "+huruf+" (dummy)"); }
+
+// Load kosakata
+const vocabFiles={
+  N5:["n5_vocab_part1.json","n5_vocab_part2.json","n5_vocab_part3.json","n5_vocab_part4.json"],
+  N4:["n4_vocab_part1.json","n4_vocab_part2.json","n4_vocab_part3.json","n4_vocab_part4.json","n4_vocab_part5.json","n4_vocab_part6.json","n4_vocab_part7.json","n4_vocab_part8.json"],
+  N1:["n1_vocab_part1.json","n1_vocab_part2.json","n1_vocab_part3.json","n1_vocab_part4.json","n1_vocab_part5.json"]
+};
+let allVocab={N5:[],N4:[],N1:[]};
+
+function loadVocab(level){
+  vocabFiles[level].forEach(file=>{
+    fetch(file).then(res=>res.json()).then(data=>{
+      allVocab[level].push(...data);
+      const table=document.getElementById("vocabTable"+level);
+      data.forEach(item=>{
+        const row=table.insertRow();
+        row.innerHTML=`<td>${item.japanese}</td><td>${item.romaji}</td><td>${item.meaning}</td>
+        <td><button onclick="playAudio('${item.japanese}')">▶️</button></td>`;
+      });
+    });
+  });
+}
+
+// Filter search
+function filterTable(tableId,inputId){
+  const input=document.getElementById(inputId).value.toLowerCase();
+  const table=document.getElementById(tableId);
+  const tr=table.getElementsByTagName("tr");
+  for(let i=1;i<tr.length;i++){
+    const td=tr[i].getElementsByTagName("td")[0];
+    tr[i].style.display=td && td.textContent.toLowerCase().includes(input)?"":"none";
+  }
+}
+
+// Latihan N1
+let questions = [], currentQ = 0;
+
+function prepareQuestions(){
+  const gabungan = [...allVocab.N5, ...allVocab.N4];
+
+  questions = gabungan.map(item => ({
+    q: item.japanese,
+    correct: item.romaji,
+    choices: shuffle([
+      item.romaji,
+      getRandomChoice(item.romaji, gabungan),
+      getRandomChoice(item.romaji, gabungan)
+    ])
+  }));
+
+  nextQuestion();
+}
+function getRandomChoice(exclude, array){
+  let choice;
+  do {
+    choice = array[Math.floor(Math.random() * array.length)].romaji;
+  } while (choice === exclude);
+  return choice;
+}
+function shuffle(arr){ for(let i=arr.length-1;i>0;i--){ const j=Math.floor(Math.random()*(i+1)); [arr[i],arr[j]]=[arr[j],arr[i]];} return arr; }
+function nextQuestion(){
+  if(questions.length===0) return;
+  const q=questions[currentQ];
+  document.getElementById("question").innerText=`Apa romaji dari kata: ${q.q}?`;
+  const choicesDiv=document.getElementById("choices");
+  choicesDiv.innerHTML="";
+  shuffle(q.choices).forEach(c=>{
+    const btn=document.createElement("button");
+    btn.innerText=c;
+    btn.onclick=()=>checkAnswer(c,q.correct);
+    choicesDiv.appendChild(btn);
+  });
+}
+function checkAnswer(selected,correct){
+  const fb=document.getElementById("feedback");
+  fb.innerText=selected===correct?"✅ Benar!":`❌ Salah! Jawaban benar: ${correct}`;
+  currentQ=(currentQ+1)%questions.length;
+}
+
+// Load semua kosakata
+document.addEventListener("DOMContentLoaded",()=>{
+  loadVocab("N5");
+  loadVocab("N4");
+  loadVocab("N1");
+  setTimeout(prepareQuestions,1000); // tunggu N1 load
+});
+</script>
+</body>
+</html>

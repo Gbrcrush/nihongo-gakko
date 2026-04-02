@@ -1,0 +1,22 @@
+[
+  {"japanese":"買い物","reading":"かいもの","romaji":"kaimono","meaning":"belanja"},
+  {"japanese":"店員","reading":"てんいん","romaji":"tenin","meaning":"pegawai toko"},
+  {"japanese":"客","reading":"きゃく","romaji":"kyaku","meaning":"tamu/pelanggan"},
+  {"japanese":"値段","reading":"ねだん","romaji":"nedan","meaning":"harga"},
+  {"japanese":"安い","reading":"やすい","romaji":"yasui","meaning":"murah"},
+  {"japanese":"高い","reading":"たかい","romaji":"takai","meaning":"mahal/tinggi"},
+  {"japanese":"新しい","reading":"あたらしい","romaji":"atarashii","meaning":"baru"},
+  {"japanese":"古い","reading":"ふるい","romaji":"furui","meaning":"lama"},
+  {"japanese":"大きい","reading":"おおきい","romaji":"ookii","meaning":"besar"},
+  {"japanese":"小さい","reading":"ちいさい","romaji":"chiisai","meaning":"kecil"},
+  {"japanese":"長い","reading":"ながい","romaji":"nagai","meaning":"panjang"},
+  {"japanese":"短い","reading":"みじかい","romaji":"mijikai","meaning":"pendek"},
+  {"japanese":"広い","reading":"ひろい","romaji":"hiroi","meaning":"luas"},
+  {"japanese":"狭い","reading":"せまい","romaji":"semai","meaning":"sempit"},
+  {"japanese":"重い","reading":"おもい","romaji":"omoi","meaning":"berat"},
+  {"japanese":"軽い","reading":"かるい","romaji":"karui","meaning":"ringan"},
+  {"japanese":"早い","reading":"はやい","romaji":"hayai","meaning":"cepat/pagi"},
+  {"japanese":"遅い","reading":"おそい","romaji":"osoi","meaning":"lambat/telat"},
+  {"japanese":"近い","reading":"ちかい","romaji":"chikai","meaning":"dekat"},
+  {"japanese":"遠い","reading":"とおい","romaji":"tooi","meaning":"jauh"}
+]

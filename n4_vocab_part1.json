@@ -1,0 +1,22 @@
+[
+  {"japanese":"学校","reading":"がっこう","romaji":"gakkou","meaning":"sekolah"},
+  {"japanese":"先生","reading":"せんせい","romaji":"sensei","meaning":"guru"},
+  {"japanese":"友達","reading":"ともだち","romaji":"tomodachi","meaning":"teman"},
+  {"japanese":"猫","reading":"ねこ","romaji":"neko","meaning":"kucing"},
+  {"japanese":"犬","reading":"いぬ","romaji":"inu","meaning":"anjing"},
+  {"japanese":"本","reading":"ほん","romaji":"hon","meaning":"buku"},
+  {"japanese":"水","reading":"みず","romaji":"mizu","meaning":"air"},
+  {"japanese":"食べる","reading":"たべる","romaji":"taberu","meaning":"makan"},
+  {"japanese":"飲む","reading":"のむ","romaji":"nomu","meaning":"minum"},
+  {"japanese":"行く","reading":"いく","romaji":"iku","meaning":"pergi"},
+  {"japanese":"来る","reading":"くる","romaji":"kuru","meaning":"datang"},
+  {"japanese":"見る","reading":"みる","romaji":"miru","meaning":"melihat"},
+  {"japanese":"聞く","reading":"きく","romaji":"kiku","meaning":"mendengar"},
+  {"japanese":"話す","reading":"はなす","romaji":"hanasu","meaning":"berbicara"},
+  {"japanese":"買う","reading":"かう","romaji":"kau","meaning":"membeli"},
+  {"japanese":"遊ぶ","reading":"あそぶ","romaji":"asobu","meaning":"bermain"},
+  {"japanese":"寝る","reading":"ねる","romaji":"neru","meaning":"tidur"},
+  {"japanese":"起きる","reading":"おきる","romaji":"okiru","meaning":"bangun"},
+  {"japanese":"新しい","reading":"あたらしい","romaji":"atarashii","meaning":"baru"},
+  {"japanese":"古い","reading":"ふるい","romaji":"furui","meaning":"lama"}
+]

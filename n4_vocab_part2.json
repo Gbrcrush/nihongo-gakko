@@ -1,0 +1,22 @@
+[
+  {"japanese":"店","reading":"みせ","romaji":"mise","meaning":"toko"},
+  {"japanese":"駅","reading":"えき","romaji":"eki","meaning":"stasiun"},
+  {"japanese":"道","reading":"みち","romaji":"michi","meaning":"jalan"},
+  {"japanese":"車","reading":"くるま","romaji":"kuruma","meaning":"mobil"},
+  {"japanese":"電車","reading":"でんしゃ","romaji":"densha","meaning":"kereta"},
+  {"japanese":"飛行機","reading":"ひこうき","romaji":"hikouki","meaning":"pesawat"},
+  {"japanese":"自転車","reading":"じてんしゃ","romaji":"jitensha","meaning":"sepeda"},
+  {"japanese":"雨","reading":"あめ","romaji":"ame","meaning":"hujan"},
+  {"japanese":"雪","reading":"ゆき","romaji":"yuki","meaning":"salju"},
+  {"japanese":"天気","reading":"てんき","romaji":"tenki","meaning":"cuaca"},
+  {"japanese":"暑い","reading":"あつい","romaji":"atsui","meaning":"panas (cuaca)"},
+  {"japanese":"寒い","reading":"さむい","romaji":"samui","meaning":"dingin (cuaca)"},
+  {"japanese":"涼しい","reading":"すずしい","romaji":"suzushii","meaning":"sejuk"},
+  {"japanese":"暖かい","reading":"あたたかい","romaji":"atatakai","meaning":"hangat"},
+  {"japanese":"風","reading":"かぜ","romaji":"kaze","meaning":"angin"},
+  {"japanese":"天気予報","reading":"てんきよほう","romaji":"tenkiyohou","meaning":"prakiraan cuaca"},
+  {"japanese":"朝","reading":"あさ","romaji":"asa","meaning":"pagi"},
+  {"japanese":"昼","reading":"ひる","romaji":"hiru","meaning":"siang"},
+  {"japanese":"夜","reading":"よる","romaji":"yoru","meaning":"malam"},
+  {"japanese":"晩","reading":"ばん","romaji":"ban","meaning":"malam (lebih formal)"}
+]

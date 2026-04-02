@@ -1,0 +1,22 @@
+[
+  {"japanese":"駅前","reading":"えきまえ","romaji":"ekimae","meaning":"depan stasiun"},
+  {"japanese":"交差点","reading":"こうさてん","romaji":"kousaten","meaning":"persimpangan"},
+  {"japanese":"信号","reading":"しんごう","romaji":"shingou","meaning":"lampu lalu lintas"},
+  {"japanese":"右","reading":"みぎ","romaji":"migi","meaning":"kanan"},
+  {"japanese":"左","reading":"ひだり","romaji":"hidari","meaning":"kiri"},
+  {"japanese":"前","reading":"まえ","romaji":"mae","meaning":"depan"},
+  {"japanese":"後ろ","reading":"うしろ","romaji":"ushiro","meaning":"belakang"},
+  {"japanese":"北","reading":"きた","romaji":"kita","meaning":"utara"},
+  {"japanese":"南","reading":"みなみ","romaji":"minami","meaning":"selatan"},
+  {"japanese":"東","reading":"ひがし","romaji":"higashi","meaning":"timur"},
+  {"japanese":"西","reading":"にし","romaji":"nishi","meaning":"barat"},
+  {"japanese":"上","reading":"うえ","romaji":"ue","meaning":"atas"},
+  {"japanese":"下","reading":"した","romaji":"shita","meaning":"bawah"},
+  {"japanese":"外","reading":"そと","romaji":"soto","meaning":"luar"},
+  {"japanese":"中","reading":"なか","romaji":"naka","meaning":"dalam"},
+  {"japanese":"近く","reading":"ちかく","romaji":"chikaku","meaning":"dekat"},
+  {"japanese":"遠く","reading":"とおく","romaji":"tooku","meaning":"jauh"},
+  {"japanese":"周り","reading":"まわり","romaji":"mawari","meaning":"sekitar"},
+  {"japanese":"道具","reading":"どうぐ","romaji":"dougu","meaning":"peralatan"},
+  {"japanese":"物","reading":"もの","romaji":"mono","meaning":"benda"}
+]

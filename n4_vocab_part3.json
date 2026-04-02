@@ -1,0 +1,22 @@
+[
+  {"japanese":"週","reading":"しゅう","romaji":"shuu","meaning":"minggu"},
+  {"japanese":"月","reading":"つき","romaji":"tsuki","meaning":"bulan (alam)"},
+  {"japanese":"年","reading":"とし","romaji":"toshi","meaning":"tahun"},
+  {"japanese":"今日","reading":"きょう","romaji":"kyou","meaning":"hari ini"},
+  {"japanese":"昨日","reading":"きのう","romaji":"kinou","meaning":"kemarin"},
+  {"japanese":"明日","reading":"あした","romaji":"ashita","meaning":"besok"},
+  {"japanese":"時間","reading":"じかん","romaji":"jikan","meaning":"waktu/jam"},
+  {"japanese":"分","reading":"ふん","romaji":"fun","meaning":"menit"},
+  {"japanese":"秒","reading":"びょう","romaji":"byou","meaning":"detik"},
+  {"japanese":"時計","reading":"とけい","romaji":"tokei","meaning":"jam"},
+  {"japanese":"朝ごはん","reading":"あさごはん","romaji":"asagohan","meaning":"sarapan"},
+  {"japanese":"昼ごはん","reading":"ひるごはん","romaji":"hirugohan","meaning":"makan siang"},
+  {"japanese":"晩ごはん","reading":"ばんごはん","romaji":"bangohan","meaning":"makan malam"},
+  {"japanese":"食事","reading":"しょくじ","romaji":"shokuji","meaning":"makan"},
+  {"japanese":"料理","reading":"りょうり","romaji":"ryouri","meaning":"masakan"},
+  {"japanese":"朝食","reading":"ちょうしょく","romaji":"choushoku","meaning":"sarapan (formal)"},
+  {"japanese":"昼食","reading":"ちゅうしょく","romaji":"chuushoku","meaning":"makan siang (formal)"},
+  {"japanese":"夕食","reading":"ゆうしょく","romaji":"yuushoku","meaning":"makan malam (formal)"},
+  {"japanese":"お茶","reading":"おちゃ","romaji":"ocha","meaning":"teh"},
+  {"japanese":"水","reading":"みず","romaji":"mizu","meaning":"air"}
+]

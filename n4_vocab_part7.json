@@ -1,0 +1,22 @@
+[
+  {"japanese":"公園","reading":"こうえん","romaji":"kouen","meaning":"taman"},
+  {"japanese":"遊園地","reading":"ゆうえんち","romaji":"yuuenchi","meaning":"taman bermain"},
+  {"japanese":"動物園","reading":"どうぶつえん","romaji":"doubutsuen","meaning":"kebun binatang"},
+  {"japanese":"海","reading":"うみ","romaji":"umi","meaning":"laut"},
+  {"japanese":"川","reading":"かわ","romaji":"kawa","meaning":"sungai"},
+  {"japanese":"山","reading":"やま","romaji":"yama","meaning":"gunung"},
+  {"japanese":"森","reading":"もり","romaji":"mori","meaning":"hutan"},
+  {"japanese":"池","reading":"いけ","romaji":"ike","meaning":"kolam"},
+  {"japanese":"花","reading":"はな","romaji":"hana","meaning":"bunga"},
+  {"japanese":"木","reading":"き","romaji":"ki","meaning":"pohon"},
+  {"japanese":"葉","reading":"は","romaji":"ha","meaning":"daun"},
+  {"japanese":"実","reading":"み","romaji":"mi","meaning":"buah"},
+  {"japanese":"空","reading":"そら","romaji":"sora","meaning":"langit"},
+  {"japanese":"星","reading":"ほし","romaji":"hoshi","meaning":"bintang"},
+  {"japanese":"月","reading":"つき","romaji":"tsuki","meaning":"bulan (alam)"},
+  {"japanese":"太陽","reading":"たいよう","romaji":"taiyou","meaning":"matahari"},
+  {"japanese":"雨","reading":"あめ","romaji":"ame","meaning":"hujan"},
+  {"japanese":"雪","reading":"ゆき","romaji":"yuki","meaning":"salju"},
+  {"japanese":"風","reading":"かぜ","romaji":"kaze","meaning":"angin"},
+  {"japanese":"雷","reading":"かみなり","romaji":"kaminari","meaning":"guntur"}
+]

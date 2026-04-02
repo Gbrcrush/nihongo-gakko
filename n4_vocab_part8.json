@@ -1,0 +1,22 @@
+[
+  {"japanese":"病院","reading":"びょういん","romaji":"byouin","meaning":"rumah sakit"},
+  {"japanese":"薬局","reading":"やっきょく","romaji":"yakkyoku","meaning":"apotik"},
+  {"japanese":"医者","reading":"いしゃ","romaji":"isha","meaning":"dokter"},
+  {"japanese":"看護師","reading":"かんごし","romaji":"kangoshi","meaning":"perawat"},
+  {"japanese":"患者","reading":"かんじゃ","romaji":"kanja","meaning":"pasien"},
+  {"japanese":"病気","reading":"びょうき","romaji":"byouki","meaning":"penyakit"},
+  {"japanese":"頭痛","reading":"ずつう","romaji":"zutsuu","meaning":"sakit kepala"},
+  {"japanese":"熱","reading":"ねつ","romaji":"netsu","meaning":"demam"},
+  {"japanese":"風邪","reading":"かぜ","romaji":"kaze","meaning":"flu"},
+  {"japanese":"咳","reading":"せき","romaji":"seki","meaning":"batuk"},
+  {"japanese":"薬","reading":"くすり","romaji":"kusuri","meaning":"obat"},
+  {"japanese":"注射","reading":"ちゅうしゃ","romaji":"chuusha","meaning":"suntikan"},
+  {"japanese":"診察","reading":"しんさつ","romaji":"shinsatsu","meaning":"pemeriksaan dokter"},
+  {"japanese":"手術","reading":"しゅじゅつ","romaji":"shujutsu","meaning":"operasi"},
+  {"japanese":"健康","reading":"けんこう","romaji":"kenkou","meaning":"kesehatan"},
+  {"japanese":"生活","reading":"せいかつ","romaji":"seikatsu","meaning":"kehidupan"},
+  {"japanese":"運動","reading":"うんどう","romaji":"undou","meaning":"olahraga"},
+  {"japanese":"食事","reading":"しょくじ","romaji":"shokuji","meaning":"makan"},
+  {"japanese":"休息","reading":"きゅうそく","romaji":"kyuusoku","meaning":"istirahat"},
+  {"japanese":"睡眠","reading":"すいみん","romaji":"suimin","meaning":"tidur"}
+]

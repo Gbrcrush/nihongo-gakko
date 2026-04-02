@@ -1,0 +1,22 @@
+[
+  {"japanese":"時間割","reading":"じかんわり","romaji":"jikanwari","meaning":"jadwal"},
+  {"japanese":"授業","reading":"じゅぎょう","romaji":"jugyou","meaning":"kelas/pelajaran"},
+  {"japanese":"宿題","reading":"しゅくだい","romaji":"shukudai","meaning":"PR/tugas rumah"},
+  {"japanese":"教科書","reading":"きょうかしょ","romaji":"kyoukasho","meaning":"buku pelajaran"},
+  {"japanese":"問題","reading":"もんだい","romaji":"mondai","meaning":"soal/masalah"},
+  {"japanese":"答え","reading":"こたえ","romaji":"kotae","meaning":"jawaban"},
+  {"japanese":"勉強","reading":"べんきょう","romaji":"benkyou","meaning":"belajar"},
+  {"japanese":"試験","reading":"しけん","romaji":"shiken","meaning":"ujian"},
+  {"japanese":"点数","reading":"てんすう","romaji":"tensuu","meaning":"nilai/score"},
+  {"japanese":"成績","reading":"せいせき","romaji":"seiseki","meaning":"hasil belajar"},
+  {"japanese":"学校生活","reading":"がっこうせいかつ","romaji":"gakkouseikatsu","meaning":"kehidupan sekolah"},
+  {"japanese":"入学","reading":"にゅうがく","romaji":"nyuugaku","meaning":"masuk sekolah"},
+  {"japanese":"卒業","reading":"そつぎょう","romaji":"sotsugyou","meaning":"lulus"},
+  {"japanese":"休み","reading":"やすみ","romaji":"yasumi","meaning":"libur/istirahat"},
+  {"japanese":"朝礼","reading":"ちょうれい","romaji":"chourei","meaning":"apel pagi"},
+  {"japanese":"授与式","reading":"じゅよしき","romaji":"jyuyoshiki","meaning":"upacara pemberian"},
+  {"japanese":"体育","reading":"たいいく","romaji":"taiiku","meaning":"olahraga"},
+  {"japanese":"音楽","reading":"おんがく","romaji":"ongaku","meaning":"musik"},
+  {"japanese":"美術","reading":"びじゅつ","romaji":"bijutsu","meaning":"seni rupa"},
+  {"japanese":"図書館","reading":"としょかん","romaji":"toshokan","meaning":"perpustakaan"}
+]
